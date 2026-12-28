@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Dataset publishing and dataset surfaces
+
+Before adding or updating a Pergamon dataset, its documentation page, or its marketing/landing page, follow the canonical end-to-end guide [`pergamon-forge/docs/runbooks/publishing-datasets.md`](https://github.com/pergamon-labs/pergamon-forge/blob/main/docs/runbooks/publishing-datasets.md). Schema locations are indexed in [`one-orbit-data-schemas.md`](https://github.com/pergamon-labs/pergamon-forge/blob/main/docs/architecture/one-orbit-data-schemas.md). When you change publishing procedures, tooling, APIs, or visual standards, update that guide and schema map in the same PR.
+
 ## Scope
 
 Instructions in this file apply to this repository.
